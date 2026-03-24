@@ -1,0 +1,12 @@
+package com.example.Task_Manager.repository;
+
+import java.util.List;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.example.Task_Manager.model.task;
+//import com.sun.tools.javac.util.List;
+
+public interface TaskRepository extends JpaRepository<task, Long> {
+    List<task> findByUsername(String username);
+}
